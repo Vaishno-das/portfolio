@@ -1,0 +1,11 @@
+{
+  "name": "vaishno-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "export-pdf": "node scripts/generate_pdf.js"
+  },
+  "dependencies": {
+    "puppeteer": "^20.8.1"
+  }
+}
