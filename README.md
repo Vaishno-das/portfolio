@@ -1,50 +1,48 @@
 # Portfolio
 
-This is a lightweight static portfolio you can customize and publish to GitHub Pages.
+# Personal Portfolio Website
 
-Quick start
+## Overview
+This is my personal portfolio website showcasing my skills, projects, resume, and contact information. The website is designed to highlight my work in Data Science, Machine Learning, and Web Development.
 
-1. Replace the placeholder text and links in `index.html` and `css/style.css`.
-2. Open `index.html` locally to preview.
+---
 
-Run locally
+## Features
+- Responsive modern UI
+- About section
+- Skills section
+- Projects showcase
+- Resume download
+- Contact information
+- Smooth navigation
 
-Open `index.html` in your browser or run a local static server, for example:
+---
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Tailwind CSS
+- Git & GitHub
+
+---
+
+## Projects Included
+### Credit Card Default Prediction
+Machine Learning project for predicting customer default risk using Python and Scikit-learn.
+
+### Portfolio Website
+Personal responsive portfolio website for showcasing projects and skills.
+
+---
+
+## Installation
+
+Clone the repository:
 
 ```bash
-# Python 3
-python -m http.server 8000
-# then open http://localhost:8000
-```
-
-Generate `resume.pdf` locally
-
-If you want a downloadable PDF (`resume.pdf`) in the site root, you can generate it locally using the included Node script. Node.js must be installed.
-
-```bash
-npm ci
-npm run export-pdf
-# the generated file will be at ./public/resume.pdf — move or copy it to ./resume.pdf
-cp public/resume.pdf ./resume.pdf
-```
-
-Publish to GitHub Pages
-
-1. Create a new GitHub repository (or use an existing one).
-2. From your project folder run:
-
-```bash
-git init
-git add .
-git commit -m "Initial portfolio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
-
-3. In GitHub, go to the repository Settings → Pages and set the source branch to `main` (root). Save — your site will be published at `https://<your-username>.github.io/<your-repo>/`.
-
-Optional: If you prefer deploying from the `gh-pages` branch, use the `gh-pages` npm package or GitHub Actions.
+git clone https://github.com/Vaishno-das/portfolio.git
 
 Customization
 
